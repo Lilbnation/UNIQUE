@@ -1,0 +1,6 @@
+{
+  "name": "Unique Contacts",
+  "description": "A beautifully designed, high-utility contacts manager with local database persistence, advanced search filters, categories, and custom notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
